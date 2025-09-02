@@ -1,0 +1,28 @@
+{
+  "name": "Weather App",
+  "short_name": "Weather",
+  "description": "A comprehensive weather application with real-time data",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#74b9ff",
+  "theme_color": "#0984e3",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='bg' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%2374b9ff'/><stop offset='50%' style='stop-color:%230984e3'/><stop offset='100%' style='stop-color:%236c5ce7'/></linearGradient></defs><rect width='192' height='192' rx='24' fill='url(%23bg)'/><circle cx='72' cy='72' r='24' fill='%23ffeaa7' stroke='%23fdcb6e' stroke-width='4'/><path d='M120 108 C144 108 156 120 156 132 C156 144 144 156 120 156 L84 156 C72 156 60 144 60 132 C60 120 72 108 84 108 C84 96 96 84 108 84 C120 84 132 96 132 108 L120 108 Z' fill='%23ffffff' opacity='0.9'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='bg' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%2374b9ff'/><stop offset='50%' style='stop-color:%230984e3'/><stop offset='100%' style='stop-color:%236c5ce7'/></linearGradient></defs><rect width='512' height='512' rx='64' fill='url(%23bg)'/><circle cx='192' cy='192' r='64' fill='%23ffeaa7' stroke='%23fdcb6e' stroke-width='8'/><path d='M320 288 C384 288 416 320 416 352 C416 384 384 416 320 416 L224 416 C192 416 160 384 160 352 C160 320 192 288 224 288 C224 256 256 224 288 224 C320 224 352 256 352 288 L320 288 Z' fill='%23ffffff' opacity='0.9'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
